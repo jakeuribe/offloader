@@ -12,10 +12,10 @@ keywords = ["encryption", "backup", "age", "cli"]
 categories = ["command-line-utilities", "cryptography"]
 
 [dependencies]
-age = "0.12"
+age = "0.13"
 clap = { version = "4.6.7", default-features = false, features = ["std", "derive", "env", "help", "usage", "error-context", "suggestions", "color"] }
 getrandom = "0.4.3"
-rpassword = "7.5.4"
+rpassword = "8.0.0"
 tempfile = "3.27.0"
 thiserror = "2.0.21"
 
